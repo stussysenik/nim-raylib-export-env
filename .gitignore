@@ -1,0 +1,9 @@
+# Compiled Nim binaries
+env_takeout
+scan_probe
+
+# Nim cache
+nimcache/
+
+# macOS
+.DS_Store
